@@ -1,6 +1,6 @@
 {
-  "current_day": 130,
-  "last_topic": "数据跨境流动与国家安全审查",
+  "current_day": 131,
+  "last_topic": "全球技术标准之争与国家战略博弈",
   "history": [
     {
       "date": "2026-06-25",
@@ -1030,6 +1030,14 @@
       "date": "2026-11-28",
       "day": 129,
       "topic": "数据跨境流动与国家安全审查",
+      "module": "全球化与制度",
+      "level": "advanced",
+      "style": "case_review"
+    },
+    {
+      "date": "2026-11-29",
+      "day": 130,
+      "topic": "全球技术标准之争与国家战略博弈",
       "module": "全球化与制度",
       "level": "advanced",
       "style": "case_review"
