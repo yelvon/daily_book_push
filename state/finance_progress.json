@@ -1,6 +1,6 @@
 {
-  "current_day": 135,
-  "last_topic": "机构投资者在市场波动中私募资产的再平衡困境",
+  "current_day": 136,
+  "last_topic": "地缘政治重塑下的全球资产配置挑战",
   "history": [
     {
       "date": "2026-07-08",
@@ -1070,6 +1070,14 @@
       "date": "2026-11-28",
       "day": 134,
       "topic": "机构投资者在市场波动中私募资产的再平衡困境",
+      "module": "资产配置",
+      "level": "advanced",
+      "style": "case_review"
+    },
+    {
+      "date": "2026-11-29",
+      "day": 135,
+      "topic": "地缘政治重塑下的全球资产配置挑战",
       "module": "资产配置",
       "level": "advanced",
       "style": "case_review"
