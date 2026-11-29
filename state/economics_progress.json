@@ -1,6 +1,6 @@
 {
-  "current_day": 131,
-  "last_topic": "全球技术标准之争与国家战略博弈",
+  "current_day": 132,
+  "last_topic": "制度的互操作性与全球化挑战",
   "history": [
     {
       "date": "2026-06-25",
@@ -1041,6 +1041,14 @@
       "module": "全球化与制度",
       "level": "advanced",
       "style": "case_review"
+    },
+    {
+      "date": "2026-11-30",
+      "day": 131,
+      "topic": "制度的互操作性与全球化挑战",
+      "module": "全球化与制度",
+      "level": "advanced",
+      "style": "concept"
     }
   ]
 }
