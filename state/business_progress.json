@@ -1,6 +1,6 @@
 {
-  "current_day": 151,
-  "last_case": "从增长幻象到核心逻辑错位：创业失败的常见反模式",
+  "current_day": 152,
+  "last_case": "MoviePass的“无限观影”陷阱",
   "history": [
     {
       "date": "2026-06-26",
@@ -1351,6 +1351,15 @@
       "module": "失败案例与反模式",
       "level": "advanced",
       "style": "case_review"
+    },
+    {
+      "date": "2026-11-30",
+      "day": 151,
+      "case": "MoviePass的“无限观影”陷阱",
+      "company": "MoviePass",
+      "module": "失败案例与反模式",
+      "level": "advanced",
+      "style": "case"
     }
   ]
 }
