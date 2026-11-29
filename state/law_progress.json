@@ -1,6 +1,6 @@
 {
-  "current_day": 155,
-  "last_topic": "当民事纠纷撞上刑事犯罪：诉讼“中止”与“移送”的玄机",
+  "current_day": 156,
+  "last_topic": "仲裁裁决的“执行不能”：当公共利益或行政规章成为拦路虎",
   "history": [
     {
       "date": "2026-06-26",
@@ -1230,6 +1230,14 @@
       "date": "2026-11-28",
       "day": 154,
       "topic": "当民事纠纷撞上刑事犯罪：诉讼“中止”与“移送”的玄机",
+      "module": "争议解决与维权",
+      "level": "advanced",
+      "style": "case_review"
+    },
+    {
+      "date": "2026-11-29",
+      "day": 155,
+      "topic": "仲裁裁决的“执行不能”：当公共利益或行政规章成为拦路虎",
       "module": "争议解决与维权",
       "level": "advanced",
       "style": "case_review"
