@@ -1,6 +1,6 @@
 {
-  "current_day": 152,
-  "last_case": "MoviePass的“无限观影”陷阱",
+  "current_day": 153,
+  "last_case": "Magic Leap的“愿景驱动”陷阱",
   "history": [
     {
       "date": "2026-06-26",
@@ -1357,6 +1357,15 @@
       "day": 151,
       "case": "MoviePass的“无限观影”陷阱",
       "company": "MoviePass",
+      "module": "失败案例与反模式",
+      "level": "advanced",
+      "style": "case"
+    },
+    {
+      "date": "2026-12-01",
+      "day": 152,
+      "case": "Magic Leap的“愿景驱动”陷阱",
+      "company": "Magic Leap",
       "module": "失败案例与反模式",
       "level": "advanced",
       "style": "case"
