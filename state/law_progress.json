@@ -1,6 +1,6 @@
 {
-  "current_day": 156,
-  "last_topic": "仲裁裁决的“执行不能”：当公共利益或行政规章成为拦路虎",
+  "current_day": 157,
+  "last_topic": "国际商事法庭与“一站式”纠纷解决机制",
   "history": [
     {
       "date": "2026-06-26",
@@ -1241,6 +1241,14 @@
       "module": "争议解决与维权",
       "level": "advanced",
       "style": "case_review"
+    },
+    {
+      "date": "2026-11-30",
+      "day": 156,
+      "topic": "国际商事法庭与“一站式”纠纷解决机制",
+      "module": "争议解决与维权",
+      "level": "advanced",
+      "style": "concept"
     }
   ]
 }
