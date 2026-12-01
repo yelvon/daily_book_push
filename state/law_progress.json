@@ -1,6 +1,6 @@
 {
-  "current_day": 157,
-  "last_topic": "国际商事法庭与“一站式”纠纷解决机制",
+  "current_day": 158,
+  "last_topic": "诉前与诉中财产保全",
   "history": [
     {
       "date": "2026-06-26",
@@ -1246,6 +1246,14 @@
       "date": "2026-11-30",
       "day": 156,
       "topic": "国际商事法庭与“一站式”纠纷解决机制",
+      "module": "争议解决与维权",
+      "level": "advanced",
+      "style": "concept"
+    },
+    {
+      "date": "2026-12-02",
+      "day": 157,
+      "topic": "诉前与诉中财产保全",
       "module": "争议解决与维权",
       "level": "advanced",
       "style": "concept"
