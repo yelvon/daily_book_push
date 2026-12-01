@@ -1,6 +1,6 @@
 {
-  "current_day": 132,
-  "last_topic": "制度的互操作性与全球化挑战",
+  "current_day": 133,
+  "last_topic": "全球公共品的提供与挑战",
   "history": [
     {
       "date": "2026-06-25",
@@ -1046,6 +1046,14 @@
       "date": "2026-11-30",
       "day": 131,
       "topic": "制度的互操作性与全球化挑战",
+      "module": "全球化与制度",
+      "level": "advanced",
+      "style": "concept"
+    },
+    {
+      "date": "2026-12-01",
+      "day": 132,
+      "topic": "全球公共品的提供与挑战",
       "module": "全球化与制度",
       "level": "advanced",
       "style": "concept"
