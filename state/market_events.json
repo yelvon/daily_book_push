@@ -1,5 +1,5 @@
 {
-  "last_run_date": "2026-12-02",
+  "last_run_date": "2026-12-03",
   "history": [
     {
       "date": "2026-06-26",
@@ -24,6 +24,14 @@
       "event_date": "待确认",
       "status": "watchlist",
       "risk_level": "high"
+    },
+    {
+      "date": "2026-12-03",
+      "event": "美联储FOMC利率决议及宏观数据密集发布",
+      "region": "综合",
+      "event_date": "待确认",
+      "status": "watchlist",
+      "risk_level": "medium"
     }
   ]
 }
