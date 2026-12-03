@@ -1,6 +1,6 @@
 {
-  "current_day": 158,
-  "last_topic": "诉前与诉中财产保全",
+  "current_day": 159,
+  "last_topic": "公司决议效力瑕疵之诉",
   "history": [
     {
       "date": "2026-06-26",
@@ -1254,6 +1254,14 @@
       "date": "2026-12-02",
       "day": 157,
       "topic": "诉前与诉中财产保全",
+      "module": "争议解决与维权",
+      "level": "advanced",
+      "style": "concept"
+    },
+    {
+      "date": "2026-12-03",
+      "day": 158,
+      "topic": "公司决议效力瑕疵之诉",
       "module": "争议解决与维权",
       "level": "advanced",
       "style": "concept"
