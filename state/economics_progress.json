@@ -1,6 +1,6 @@
 {
-  "current_day": 134,
-  "last_topic": "制度性摩擦与全球化成本",
+  "current_day": 135,
+  "last_topic": "制度韧性网络",
   "history": [
     {
       "date": "2026-06-25",
@@ -1062,6 +1062,14 @@
       "date": "2026-12-02",
       "day": 133,
       "topic": "制度性摩擦与全球化成本",
+      "module": "全球化与制度",
+      "level": "advanced",
+      "style": "concept"
+    },
+    {
+      "date": "2026-12-03",
+      "day": 134,
+      "topic": "制度韧性网络",
       "module": "全球化与制度",
       "level": "advanced",
       "style": "concept"
