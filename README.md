@@ -246,8 +246,8 @@ python main.py --mode finance --dry-run
 
 ```bash
 CURSOR_MODEL=composer-2.5
-GEMINI_MODEL=gemini/gemini-2.5-flash
-GEMINI_MODEL_FALLBACK=gemini/gemini-2.0-flash
+GEMINI_MODEL=  # 留空自动发现可用模型，也可手动指定如 gemini/gemini-3.5-flash-lite
+GEMINI_MODEL_FALLBACK=
 GEMINI_USE_SEARCH=true
 WECHAT_MSG_TYPE=text
 WECHAT_PERSONAL_COMPAT=true

@@ -2,8 +2,12 @@
 
 from __future__ import annotations
 
+import json
 import logging
-from typing import Any, Dict, List, Optional
+import re
+import urllib.parse
+import urllib.request
+from typing import Any, Dict, List, Optional, Tuple
 
 import litellm
 from tenacity import retry, retry_if_exception, stop_after_attempt, wait_exponential
@@ -13,7 +17,11 @@ from src.cursor_client import completion as cursor_completion
 
 logger = logging.getLogger(__name__)
 
-DEFAULT_GEMINI_MODEL_FALLBACK = "gemini/gemini-2.0-flash"
+# 仅当自动发现失败时使用的兜底模型（Google 在 404 报错中推荐的当前模型）
+_FALLBACK_GEMINI_MODELS = ["gemini/gemini-3.5-flash-lite", "gemini/gemini-3.8-flash"]
+# 已对新项目下线的模型：配置里即使写了也忽略，转自动发现
+_DEPRECATED_GEMINI_MODELS = {"gemini/gemini-2.5-flash", "gemini/gemini-2.0-flash"}
+_discovered_models_cache: Optional[List[str]] = None
 _RETRYABLE_KEYWORDS = (
     "503",
     "429",
@@ -49,11 +57,70 @@ def _is_retryable_llm_error(exc: BaseException) -> bool:
     return any(keyword in msg for keyword in _RETRYABLE_KEYWORDS)
 
 
+def _model_version_key(name: str) -> Tuple[Tuple[int, ...], int, int]:
+    """flash 模型排序键：版本号越高越优先；同版本正式版优先于 preview，flash 优先于 flash-lite。"""
+    m = re.search(r"gemini-(\d+(?:\.\d+)*)", name)
+    version = tuple(int(x) for x in m.group(1).split(".")) if m else (0,)
+    is_preview = 1 if ("preview" in name or "exp" in name) else 0
+    is_lite = 1 if "lite" in name else 0
+    return (version, -is_preview, -is_lite)
+
+
+def _discover_gemini_models(api_key: str) -> List[str]:
+    """向 Gemini API 查询该 key 实际可用的 flash 模型，按版本从新到旧排序。
+
+    模型下线/上新时无需改配置；查询失败返回空列表，由调用方走兜底。
+    """
+    global _discovered_models_cache
+    if _discovered_models_cache is not None:
+        return _discovered_models_cache
+    models: List[str] = []
+    try:
+        url = (
+            "https://generativelanguage.googleapis.com/v1beta/models?pageSize=200&key="
+            + urllib.parse.quote(api_key)
+        )
+        with urllib.request.urlopen(url, timeout=15) as resp:
+            payload = json.loads(resp.read().decode("utf-8"))
+        for item in payload.get("models", []):
+            name = str(item.get("name", "")).removeprefix("models/")
+            methods = item.get("supportedGenerationMethods") or []
+            if "generateContent" not in methods:
+                continue
+            if "flash" not in name:
+                continue
+            if any(bad in name for bad in ("image", "audio", "tts", "live", "embedding")):
+                continue
+            models.append(f"gemini/{name}")
+        models.sort(key=lambda m: _model_version_key(m), reverse=True)
+        if models:
+            logger.info("Gemini 自动发现可用模型: %s", ", ".join(models[:5]))
+    except Exception as exc:  # 发现失败不致命，走兜底模型
+        logger.warning("Gemini 模型自动发现失败: %s", exc)
+        models = []
+    _discovered_models_cache = models
+    return models
+
+
+def _suggested_model_from_error(exc: BaseException) -> Optional[str]:
+    """从 Google 404 报错中解析其推荐的替代模型，如 models/gemini-3.5-flash-lite。"""
+    m = re.search(r"use models/(gemini-[\w.\-]+)", str(exc))
+    return f"gemini/{m.group(1)}" if m else None
+
+
 def _gemini_models(config: AppConfig) -> List[str]:
-    models = [config.gemini_model]
-    fallback = config.gemini_model_fallback or DEFAULT_GEMINI_MODEL_FALLBACK
-    if fallback not in models:
-        models.append(fallback)
+    # 手动配置（环境变量）优先；未配置则自动发现；发现失败用兜底模型
+    models: List[str] = []
+    for candidate in (config.gemini_model, config.gemini_model_fallback):
+        if candidate and candidate not in models:
+            if candidate in _DEPRECATED_GEMINI_MODELS:
+                logger.info("配置的模型 %s 已下线，忽略并转自动发现", candidate)
+                continue
+            models.append(candidate)
+    if not models and config.gemini_api_key:
+        models = _discover_gemini_models(config.gemini_api_key)[:3]
+    if not models:
+        models = list(_FALLBACK_GEMINI_MODELS)
     return models
 
 
@@ -113,7 +180,13 @@ def _call_gemini_with_fallback(
     use_google_search: bool,
 ) -> str:
     last_error: Optional[Exception] = None
-    for model in _gemini_models(config):
+    queue = _gemini_models(config)
+    tried: List[str] = []
+    while queue:
+        model = queue.pop(0)
+        if model in tried:
+            continue
+        tried.append(model)
         for search in _search_attempts(use_google_search, model):
             try:
                 return _gemini_completion(
@@ -133,6 +206,11 @@ def _call_gemini_with_fallback(
                     search,
                     exc,
                 )
+                suggested = _suggested_model_from_error(exc)
+                if suggested and suggested not in tried and suggested not in queue:
+                    logger.info("按 Google 报错推荐，追加替代模型: %s", suggested)
+                    queue.append(suggested)
+                    break  # 当前模型已下线，不必再试 search=False
     if last_error:
         raise last_error
     raise ValueError("未配置可用的 Gemini 模型")

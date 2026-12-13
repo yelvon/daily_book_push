@@ -136,7 +136,7 @@ class AppConfig:
     cursor_api_key: Optional[str] = None
     cursor_model: str = "composer-2.5"
     gemini_api_key: Optional[str] = None
-    gemini_model: str = "gemini/gemini-2.5-flash"
+    gemini_model: str = ""  # 空 = 自动发现可用模型
     gemini_model_fallback: Optional[str] = None
     feishu_webhook_url: Optional[str] = None
     feishu_webhook_secret: Optional[str] = None
@@ -502,8 +502,8 @@ def load_app_config(config_path: Optional[Path] = None) -> AppConfig:
         cursor_api_key=os.getenv("CURSOR_API_KEY") or None,
         cursor_model=os.getenv("CURSOR_MODEL", "composer-2.5"),
         gemini_api_key=os.getenv("GEMINI_API_KEY") or None,
-        gemini_model=os.getenv("GEMINI_MODEL", "gemini/gemini-2.5-flash"),
-        gemini_model_fallback=os.getenv("GEMINI_MODEL_FALLBACK", "gemini/gemini-2.0-flash") or None,
+        gemini_model=os.getenv("GEMINI_MODEL", "").strip(),
+        gemini_model_fallback=os.getenv("GEMINI_MODEL_FALLBACK", "").strip() or None,
         feishu_webhook_url=os.getenv("FEISHU_WEBHOOK_URL") or None,
         feishu_webhook_secret=os.getenv("FEISHU_WEBHOOK_SECRET") or None,
         feishu_webhook_keyword=os.getenv("FEISHU_WEBHOOK_KEYWORD") or None,
