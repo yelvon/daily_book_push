@@ -146,6 +146,8 @@ def _gemini_completion(
     max_tokens: int = 2048,
     use_google_search: bool = False,
 ) -> str:
+    # 新模型在 LiteLLM 参数映射中可能不支持 temperature 等参数，自动丢弃而非报错
+    litellm.drop_params = True
     kwargs: Dict[str, Any] = {
         "model": model,
         "api_key": api_key,
