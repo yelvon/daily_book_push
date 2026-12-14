@@ -1,6 +1,6 @@
 {
-  "current_day": 138,
-  "last_topic": "动态资产配置策略",
+  "current_day": 139,
+  "last_topic": "布莱克-莱特曼模型",
   "history": [
     {
       "date": "2026-07-08",
@@ -1094,6 +1094,14 @@
       "date": "2026-12-04",
       "day": 137,
       "topic": "动态资产配置策略",
+      "module": "资产配置",
+      "level": "advanced",
+      "style": "concept"
+    },
+    {
+      "date": "2026-12-14",
+      "day": 138,
+      "topic": "布莱克-莱特曼模型",
       "module": "资产配置",
       "level": "advanced",
       "style": "concept"
