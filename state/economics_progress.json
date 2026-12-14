@@ -1,6 +1,6 @@
 {
-  "current_day": 135,
-  "last_topic": "制度韧性网络",
+  "current_day": 136,
+  "last_topic": "布鲁塞尔效应",
   "history": [
     {
       "date": "2026-06-25",
@@ -1070,6 +1070,14 @@
       "date": "2026-12-03",
       "day": 134,
       "topic": "制度韧性网络",
+      "module": "全球化与制度",
+      "level": "advanced",
+      "style": "concept"
+    },
+    {
+      "date": "2026-12-14",
+      "day": 135,
+      "topic": "布鲁塞尔效应",
       "module": "全球化与制度",
       "level": "advanced",
       "style": "concept"
