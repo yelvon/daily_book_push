@@ -1,6 +1,6 @@
 {
-  "current_day": 136,
-  "last_topic": "布鲁塞尔效应",
+  "current_day": 137,
+  "last_topic": "武器化相互依存",
   "history": [
     {
       "date": "2026-06-25",
@@ -1078,6 +1078,14 @@
       "date": "2026-12-14",
       "day": 135,
       "topic": "布鲁塞尔效应",
+      "module": "全球化与制度",
+      "level": "advanced",
+      "style": "concept"
+    },
+    {
+      "date": "2026-12-15",
+      "day": 136,
+      "topic": "武器化相互依存",
       "module": "全球化与制度",
       "level": "advanced",
       "style": "concept"
