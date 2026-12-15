@@ -1,6 +1,6 @@
 {
-  "current_day": 139,
-  "last_topic": "布莱克-莱特曼模型",
+  "current_day": 140,
+  "last_topic": "层次风险平价",
   "history": [
     {
       "date": "2026-07-08",
@@ -1102,6 +1102,14 @@
       "date": "2026-12-14",
       "day": 138,
       "topic": "布莱克-莱特曼模型",
+      "module": "资产配置",
+      "level": "advanced",
+      "style": "concept"
+    },
+    {
+      "date": "2026-12-15",
+      "day": 139,
+      "topic": "层次风险平价",
       "module": "资产配置",
       "level": "advanced",
       "style": "concept"
