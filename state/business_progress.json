@@ -1,6 +1,6 @@
 {
-  "current_day": 156,
-  "last_case": "Shyp 的“伪飞轮”与规模不经济陷阱",
+  "current_day": 157,
+  "last_case": "Fast的“功能级产品”与虚荣增长陷阱",
   "history": [
     {
       "date": "2026-06-26",
@@ -1393,6 +1393,15 @@
       "day": 155,
       "case": "Shyp 的“伪飞轮”与规模不经济陷阱",
       "company": "Shyp",
+      "module": "失败案例与反模式",
+      "level": "advanced",
+      "style": "case"
+    },
+    {
+      "date": "2026-12-16",
+      "day": 156,
+      "case": "Fast的“功能级产品”与虚荣增长陷阱",
+      "company": "未知公司",
       "module": "失败案例与反模式",
       "level": "advanced",
       "style": "case"
