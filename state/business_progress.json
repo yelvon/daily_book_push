@@ -1,6 +1,6 @@
 {
-  "current_day": 157,
-  "last_case": "Fast的“功能级产品”与虚荣增长陷阱",
+  "current_day": 158,
+  "last_case": "Atrium 的“律所 SaaS 化”错位陷阱",
   "history": [
     {
       "date": "2026-06-26",
@@ -1401,6 +1401,15 @@
       "date": "2026-12-16",
       "day": 156,
       "case": "Fast的“功能级产品”与虚荣增长陷阱",
+      "company": "未知公司",
+      "module": "失败案例与反模式",
+      "level": "advanced",
+      "style": "case"
+    },
+    {
+      "date": "2026-12-17",
+      "day": 157,
+      "case": "Atrium 的“律所 SaaS 化”错位陷阱",
       "company": "未知公司",
       "module": "失败案例与反模式",
       "level": "advanced",
