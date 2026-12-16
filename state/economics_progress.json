@@ -1,6 +1,6 @@
 {
-  "current_day": 137,
-  "last_topic": "武器化相互依存",
+  "current_day": 138,
+  "last_topic": "制度的域外适用",
   "history": [
     {
       "date": "2026-06-25",
@@ -1086,6 +1086,14 @@
       "date": "2026-12-15",
       "day": 136,
       "topic": "武器化相互依存",
+      "module": "全球化与制度",
+      "level": "advanced",
+      "style": "concept"
+    },
+    {
+      "date": "2026-12-16",
+      "day": 137,
+      "topic": "制度的域外适用",
       "module": "全球化与制度",
       "level": "advanced",
       "style": "concept"
