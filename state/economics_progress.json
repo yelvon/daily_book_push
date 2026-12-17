@@ -1,6 +1,6 @@
 {
-  "current_day": 139,
-  "last_topic": "监管巴尔干化（Regulatory Balkanization）",
+  "current_day": 140,
+  "last_topic": "小多边主义（Minilateralism）",
   "history": [
     {
       "date": "2026-06-25",
@@ -1102,6 +1102,14 @@
       "date": "2026-12-17",
       "day": 138,
       "topic": "监管巴尔干化（Regulatory Balkanization）",
+      "module": "全球化与制度",
+      "level": "advanced",
+      "style": "concept"
+    },
+    {
+      "date": "2026-12-18",
+      "day": 139,
+      "topic": "小多边主义（Minilateralism）",
       "module": "全球化与制度",
       "level": "advanced",
       "style": "concept"
