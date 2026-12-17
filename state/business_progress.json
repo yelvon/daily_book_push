@@ -1,6 +1,6 @@
 {
-  "current_day": 158,
-  "last_case": "Atrium 的“律所 SaaS 化”错位陷阱",
+  "current_day": 159,
+  "last_case": "Convoy的“伪网络效应”与重周期陷阱",
   "history": [
     {
       "date": "2026-06-26",
@@ -1410,6 +1410,15 @@
       "date": "2026-12-17",
       "day": 157,
       "case": "Atrium 的“律所 SaaS 化”错位陷阱",
+      "company": "未知公司",
+      "module": "失败案例与反模式",
+      "level": "advanced",
+      "style": "case"
+    },
+    {
+      "date": "2026-12-18",
+      "day": 158,
+      "case": "Convoy的“伪网络效应”与重周期陷阱",
       "company": "未知公司",
       "module": "失败案例与反模式",
       "level": "advanced",
