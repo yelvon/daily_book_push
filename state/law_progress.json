@@ -1,6 +1,6 @@
 {
-  "current_day": 162,
-  "last_topic": "股东代表诉讼：当管理层“装睡”，小股东如何为公司代位讨债？",
+  "current_day": 163,
+  "last_topic": "债权人代位权诉讼",
   "history": [
     {
       "date": "2026-06-26",
@@ -1286,6 +1286,14 @@
       "date": "2026-12-16",
       "day": 161,
       "topic": "股东代表诉讼：当管理层“装睡”，小股东如何为公司代位讨债？",
+      "module": "争议解决与维权",
+      "level": "advanced",
+      "style": "concept"
+    },
+    {
+      "date": "2026-12-17",
+      "day": 162,
+      "topic": "债权人代位权诉讼",
       "module": "争议解决与维权",
       "level": "advanced",
       "style": "concept"
