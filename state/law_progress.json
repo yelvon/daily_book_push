@@ -1,6 +1,6 @@
 {
-  "current_day": 163,
-  "last_topic": "债权人代位权诉讼",
+  "current_day": 164,
+  "last_topic": "确认不侵权之诉：被竞对发函警告却不告你，如何主动破局？",
   "history": [
     {
       "date": "2026-06-26",
@@ -1294,6 +1294,14 @@
       "date": "2026-12-17",
       "day": 162,
       "topic": "债权人代位权诉讼",
+      "module": "争议解决与维权",
+      "level": "advanced",
+      "style": "concept"
+    },
+    {
+      "date": "2026-12-18",
+      "day": 163,
+      "topic": "确认不侵权之诉：被竞对发函警告却不告你，如何主动破局？",
       "module": "争议解决与维权",
       "level": "advanced",
       "style": "concept"
