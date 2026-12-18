@@ -1,6 +1,6 @@
 {
-  "current_day": 140,
-  "last_topic": "小多边主义（Minilateralism）",
+  "current_day": 141,
+  "last_topic": "气候俱乐部与跨境碳税机制",
   "history": [
     {
       "date": "2026-06-25",
@@ -1113,6 +1113,14 @@
       "module": "全球化与制度",
       "level": "advanced",
       "style": "concept"
+    },
+    {
+      "date": "2026-12-19",
+      "day": 140,
+      "topic": "气候俱乐部与跨境碳税机制",
+      "module": "全球化与制度",
+      "level": "advanced",
+      "style": "case_review"
     }
   ]
 }
