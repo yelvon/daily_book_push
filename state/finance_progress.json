@@ -1,6 +1,6 @@
 {
-  "current_day": 141,
-  "last_topic": "负债驱动投资（LDI）",
+  "current_day": 142,
+  "last_topic": "负债驱动投资（LDI）中的杠杆再平衡危机",
   "history": [
     {
       "date": "2026-07-08",
@@ -1121,6 +1121,14 @@
       "module": "资产配置",
       "level": "advanced",
       "style": "concept"
+    },
+    {
+      "date": "2026-12-19",
+      "day": 141,
+      "topic": "负债驱动投资（LDI）中的杠杆再平衡危机",
+      "module": "资产配置",
+      "level": "advanced",
+      "style": "case_review"
     }
   ]
 }
