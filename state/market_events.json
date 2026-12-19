@@ -1,5 +1,5 @@
 {
-  "last_run_date": "2026-12-18",
+  "last_run_date": "2026-12-19",
   "history": [
     {
       "date": "2026-06-26",
@@ -36,6 +36,14 @@
     {
       "date": "2026-12-04",
       "event": "美联储FOMC利率决议及经济预期摘要",
+      "region": "综合",
+      "event_date": "待确认",
+      "status": "watchlist",
+      "risk_level": "medium"
+    },
+    {
+      "date": "2026-12-19",
+      "event": "美国11月核心PCE物价指数与年末跨年流动性收紧",
       "region": "综合",
       "event_date": "待确认",
       "status": "watchlist",
