@@ -1,6 +1,6 @@
 {
-  "current_day": 164,
-  "last_topic": "确认不侵权之诉：被竞对发函警告却不告你，如何主动破局？",
+  "current_day": 165,
+  "last_topic": "算法泄露风波与紧急“禁令”之战",
   "history": [
     {
       "date": "2026-06-26",
@@ -1305,6 +1305,14 @@
       "module": "争议解决与维权",
       "level": "advanced",
       "style": "concept"
+    },
+    {
+      "date": "2026-12-19",
+      "day": 164,
+      "topic": "算法泄露风波与紧急“禁令”之战",
+      "module": "争议解决与维权",
+      "level": "advanced",
+      "style": "case_review"
     }
   ]
 }
