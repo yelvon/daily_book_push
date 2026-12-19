@@ -1,6 +1,6 @@
 {
-  "current_day": 141,
-  "last_topic": "气候俱乐部与跨境碳税机制",
+  "current_day": 142,
+  "last_topic": "双轨供应链与制度分流",
   "history": [
     {
       "date": "2026-06-25",
@@ -1118,6 +1118,14 @@
       "date": "2026-12-19",
       "day": 140,
       "topic": "气候俱乐部与跨境碳税机制",
+      "module": "全球化与制度",
+      "level": "advanced",
+      "style": "case_review"
+    },
+    {
+      "date": "2026-12-20",
+      "day": 141,
+      "topic": "双轨供应链与制度分流",
       "module": "全球化与制度",
       "level": "advanced",
       "style": "case_review"
