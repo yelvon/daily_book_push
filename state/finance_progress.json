@@ -1,6 +1,6 @@
 {
-  "current_day": 143,
-  "last_topic": "尾部风险对冲的“负利差失血”困境",
+  "current_day": 144,
+  "last_topic": "宏观因子资产配置",
   "history": [
     {
       "date": "2026-07-08",
@@ -1137,6 +1137,14 @@
       "module": "资产配置",
       "level": "advanced",
       "style": "case_review"
+    },
+    {
+      "date": "2026-12-21",
+      "day": 143,
+      "topic": "宏观因子资产配置",
+      "module": "资产配置",
+      "level": "advanced",
+      "style": "concept"
     }
   ]
 }
