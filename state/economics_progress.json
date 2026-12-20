@@ -1,6 +1,6 @@
 {
-  "current_day": 142,
-  "last_topic": "双轨供应链与制度分流",
+  "current_day": 143,
+  "last_topic": "深层一体化（Deep Integration）",
   "history": [
     {
       "date": "2026-06-25",
@@ -1129,6 +1129,14 @@
       "module": "全球化与制度",
       "level": "advanced",
       "style": "case_review"
+    },
+    {
+      "date": "2026-12-21",
+      "day": 142,
+      "topic": "深层一体化（Deep Integration）",
+      "module": "全球化与制度",
+      "level": "advanced",
+      "style": "concept"
     }
   ]
 }
