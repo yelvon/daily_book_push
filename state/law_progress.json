@@ -1,6 +1,6 @@
 {
-  "current_day": 166,
-  "last_topic": "“1元转让核心资产”：债权人撤销权的突围战",
+  "current_day": 167,
+  "last_topic": "举证妨碍与书证提出命令",
   "history": [
     {
       "date": "2026-06-26",
@@ -1321,6 +1321,14 @@
       "module": "争议解决与维权",
       "level": "advanced",
       "style": "case_review"
+    },
+    {
+      "date": "2026-12-21",
+      "day": 166,
+      "topic": "举证妨碍与书证提出命令",
+      "module": "争议解决与维权",
+      "level": "advanced",
+      "style": "concept"
     }
   ]
 }
