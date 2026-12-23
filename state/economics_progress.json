@@ -1,15 +1,7 @@
 {
-  "current_day": 145,
-  "last_topic": "投资者与国家争端解决机制（ISDS）",
+  "current_day": 146,
+  "last_topic": "贸易协定中的“毒丸条款”",
   "history": [
-    {
-      "date": "2026-06-25",
-      "day": 1,
-      "topic": "稀缺性",
-      "module": "基础概念",
-      "level": "beginner",
-      "style": "concept"
-    },
     {
       "date": "2026-06-26",
       "day": 2,
@@ -1150,6 +1142,14 @@
       "date": "2026-12-23",
       "day": 144,
       "topic": "投资者与国家争端解决机制（ISDS）",
+      "module": "全球化与制度",
+      "level": "advanced",
+      "style": "concept"
+    },
+    {
+      "date": "2026-12-24",
+      "day": 145,
+      "topic": "贸易协定中的“毒丸条款”",
       "module": "全球化与制度",
       "level": "advanced",
       "style": "concept"
