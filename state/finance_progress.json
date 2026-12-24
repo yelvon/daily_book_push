@@ -1,6 +1,6 @@
 {
-  "current_day": 147,
-  "last_topic": "盈余优化",
+  "current_day": 148,
+  "last_topic": "边际风险贡献与风险预算",
   "history": [
     {
       "date": "2026-07-08",
@@ -1166,6 +1166,14 @@
       "date": "2026-12-24",
       "day": 146,
       "topic": "盈余优化",
+      "module": "资产配置",
+      "level": "advanced",
+      "style": "concept"
+    },
+    {
+      "date": "2026-12-25",
+      "day": 147,
+      "topic": "边际风险贡献与风险预算",
       "module": "资产配置",
       "level": "advanced",
       "style": "concept"
