@@ -1,15 +1,7 @@
 {
-  "current_day": 146,
-  "last_topic": "贸易协定中的“毒丸条款”",
+  "current_day": 147,
+  "last_topic": "监管等效",
   "history": [
-    {
-      "date": "2026-06-26",
-      "day": 2,
-      "topic": "机会成本",
-      "module": "基础概念",
-      "level": "beginner",
-      "style": "concept"
-    },
     {
       "date": "2026-06-27",
       "day": 3,
@@ -1150,6 +1142,14 @@
       "date": "2026-12-24",
       "day": 145,
       "topic": "贸易协定中的“毒丸条款”",
+      "module": "全球化与制度",
+      "level": "advanced",
+      "style": "concept"
+    },
+    {
+      "date": "2026-12-25",
+      "day": 146,
+      "topic": "监管等效",
       "module": "全球化与制度",
       "level": "advanced",
       "style": "concept"
