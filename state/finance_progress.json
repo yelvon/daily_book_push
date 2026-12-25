@@ -1,6 +1,6 @@
 {
-  "current_day": 148,
-  "last_topic": "边际风险贡献与风险预算",
+  "current_day": 149,
+  "last_topic": "通胀冲击下的股债正相关陷阱",
   "history": [
     {
       "date": "2026-07-08",
@@ -1177,6 +1177,14 @@
       "module": "资产配置",
       "level": "advanced",
       "style": "concept"
+    },
+    {
+      "date": "2026-12-26",
+      "day": 148,
+      "topic": "通胀冲击下的股债正相关陷阱",
+      "module": "资产配置",
+      "level": "advanced",
+      "style": "case_review"
     }
   ]
 }
