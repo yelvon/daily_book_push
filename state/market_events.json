@@ -1,22 +1,6 @@
 {
-  "last_run_date": "2026-12-22",
+  "last_run_date": "2026-12-25",
   "history": [
-    {
-      "date": "2026-06-26",
-      "event": "未知事件",
-      "region": "综合",
-      "event_date": "待确认",
-      "status": "watchlist",
-      "risk_level": "medium"
-    },
-    {
-      "date": "2026-06-27",
-      "event": "美国非农就业报告",
-      "region": "综合",
-      "event_date": "待确认",
-      "status": "watchlist",
-      "risk_level": "medium"
-    },
     {
       "date": "2026-08-23",
       "event": "美联储FOMC利率决议及经济预测",
@@ -52,6 +36,14 @@
     {
       "date": "2026-12-22",
       "event": "跨年全球流动性紧缩与机构头寸再平衡",
+      "region": "综合",
+      "event_date": "待确认",
+      "status": "watchlist",
+      "risk_level": "medium"
+    },
+    {
+      "date": "2026-12-25",
+      "event": "未知事件",
       "region": "综合",
       "event_date": "待确认",
       "status": "watchlist",
