@@ -1,15 +1,7 @@
 {
-  "current_day": 147,
-  "last_topic": "监管等效",
+  "current_day": 148,
+  "last_topic": "原产地规则与价值链穿透",
   "history": [
-    {
-      "date": "2026-06-27",
-      "day": 3,
-      "topic": "热门餐厅的排队之谜",
-      "module": "基础概念",
-      "level": "beginner",
-      "style": "case_review"
-    },
     {
       "date": "2026-06-28",
       "day": 4,
@@ -1153,6 +1145,14 @@
       "module": "全球化与制度",
       "level": "advanced",
       "style": "concept"
+    },
+    {
+      "date": "2026-12-26",
+      "day": 147,
+      "topic": "原产地规则与价值链穿透",
+      "module": "全球化与制度",
+      "level": "advanced",
+      "style": "case_review"
     }
   ]
 }
