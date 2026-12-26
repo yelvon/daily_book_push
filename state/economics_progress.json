@@ -1,15 +1,7 @@
 {
-  "current_day": 148,
-  "last_topic": "原产地规则与价值链穿透",
+  "current_day": 149,
+  "last_topic": "外商投资国家安全审查",
   "history": [
-    {
-      "date": "2026-06-28",
-      "day": 4,
-      "topic": "电商限时抢购",
-      "module": "基础概念",
-      "level": "beginner",
-      "style": "case_review"
-    },
     {
       "date": "2026-06-29",
       "day": 5,
@@ -1150,6 +1142,14 @@
       "date": "2026-12-26",
       "day": 147,
       "topic": "原产地规则与价值链穿透",
+      "module": "全球化与制度",
+      "level": "advanced",
+      "style": "case_review"
+    },
+    {
+      "date": "2026-12-27",
+      "day": 148,
+      "topic": "外商投资国家安全审查",
       "module": "全球化与制度",
       "level": "advanced",
       "style": "case_review"
