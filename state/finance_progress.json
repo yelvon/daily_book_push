@@ -1,6 +1,6 @@
 {
-  "current_day": 149,
-  "last_topic": "通胀冲击下的股债正相关陷阱",
+  "current_day": 150,
+  "last_topic": "杠杆套息逆转与跨资产平仓踩踏",
   "history": [
     {
       "date": "2026-07-08",
@@ -1182,6 +1182,14 @@
       "date": "2026-12-26",
       "day": 148,
       "topic": "通胀冲击下的股债正相关陷阱",
+      "module": "资产配置",
+      "level": "advanced",
+      "style": "case_review"
+    },
+    {
+      "date": "2026-12-27",
+      "day": 149,
+      "topic": "杠杆套息逆转与跨资产平仓踩踏",
       "module": "资产配置",
       "level": "advanced",
       "style": "case_review"
