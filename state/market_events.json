@@ -1,5 +1,5 @@
 {
-  "last_run_date": "2026-12-26",
+  "last_run_date": "2026-12-27",
   "history": [
     {
       "date": "2026-08-23",
@@ -44,6 +44,14 @@
     {
       "date": "2026-12-25",
       "event": "未知事件",
+      "region": "综合",
+      "event_date": "待确认",
+      "status": "watchlist",
+      "risk_level": "medium"
+    },
+    {
+      "date": "2026-12-27",
+      "event": "美联储FOMC2027年首场利率决议与全年降息路径定调",
       "region": "综合",
       "event_date": "待确认",
       "status": "watchlist",
