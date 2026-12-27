@@ -1,6 +1,6 @@
 {
-  "current_day": 150,
-  "last_topic": "杠杆套息逆转与跨资产平仓踩踏",
+  "current_day": 151,
+  "last_topic": "协方差矩阵收缩估计（Covariance Shrinkage）",
   "history": [
     {
       "date": "2026-07-08",
@@ -1193,6 +1193,14 @@
       "module": "资产配置",
       "level": "advanced",
       "style": "case_review"
+    },
+    {
+      "date": "2026-12-28",
+      "day": 150,
+      "topic": "协方差矩阵收缩估计（Covariance Shrinkage）",
+      "module": "资产配置",
+      "level": "advanced",
+      "style": "concept"
     }
   ]
 }
