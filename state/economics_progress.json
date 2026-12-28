@@ -1,15 +1,7 @@
 {
-  "current_day": 150,
-  "last_topic": "境外投资审查",
+  "current_day": 151,
+  "last_topic": "阻断法案",
   "history": [
-    {
-      "date": "2026-06-30",
-      "day": 6,
-      "topic": "供给",
-      "module": "基础概念",
-      "level": "beginner",
-      "style": "concept"
-    },
     {
       "date": "2026-07-01",
       "day": 7,
@@ -1150,6 +1142,14 @@
       "date": "2026-12-28",
       "day": 149,
       "topic": "境外投资审查",
+      "module": "全球化与制度",
+      "level": "advanced",
+      "style": "concept"
+    },
+    {
+      "date": "2026-12-29",
+      "day": 150,
+      "topic": "阻断法案",
       "module": "全球化与制度",
       "level": "advanced",
       "style": "concept"
