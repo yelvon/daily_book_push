@@ -1,6 +1,6 @@
 {
-  "current_day": 151,
-  "last_topic": "协方差矩阵收缩估计（Covariance Shrinkage）",
+  "current_day": 152,
+  "last_topic": "均值-CVaR组合优化",
   "history": [
     {
       "date": "2026-07-08",
@@ -1198,6 +1198,14 @@
       "date": "2026-12-28",
       "day": 150,
       "topic": "协方差矩阵收缩估计（Covariance Shrinkage）",
+      "module": "资产配置",
+      "level": "advanced",
+      "style": "concept"
+    },
+    {
+      "date": "2026-12-29",
+      "day": 151,
+      "topic": "均值-CVaR组合优化",
       "module": "资产配置",
       "level": "advanced",
       "style": "concept"
