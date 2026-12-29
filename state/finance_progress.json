@@ -1,6 +1,6 @@
 {
-  "current_day": 152,
-  "last_topic": "均值-CVaR组合优化",
+  "current_day": 153,
+  "last_topic": "最大分散度组合（MDP）",
   "history": [
     {
       "date": "2026-07-08",
@@ -1206,6 +1206,14 @@
       "date": "2026-12-29",
       "day": 151,
       "topic": "均值-CVaR组合优化",
+      "module": "资产配置",
+      "level": "advanced",
+      "style": "concept"
+    },
+    {
+      "date": "2026-12-30",
+      "day": 152,
+      "topic": "最大分散度组合（MDP）",
       "module": "资产配置",
       "level": "advanced",
       "style": "concept"
