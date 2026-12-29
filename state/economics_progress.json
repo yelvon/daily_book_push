@@ -1,15 +1,7 @@
 {
-  "current_day": 151,
-  "last_topic": "阻断法案",
+  "current_day": 152,
+  "last_topic": "监管套利",
   "history": [
-    {
-      "date": "2026-07-01",
-      "day": 7,
-      "topic": "价格",
-      "module": "基础概念",
-      "level": "beginner",
-      "style": "concept"
-    },
     {
       "date": "2026-07-02",
       "day": 8,
@@ -1150,6 +1142,14 @@
       "date": "2026-12-29",
       "day": 150,
       "topic": "阻断法案",
+      "module": "全球化与制度",
+      "level": "advanced",
+      "style": "concept"
+    },
+    {
+      "date": "2026-12-30",
+      "day": 151,
+      "topic": "监管套利",
       "module": "全球化与制度",
       "level": "advanced",
       "style": "concept"
