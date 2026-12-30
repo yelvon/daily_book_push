@@ -1,6 +1,6 @@
 {
-  "current_day": 153,
-  "last_topic": "最大分散度组合（MDP）",
+  "current_day": 154,
+  "last_topic": "重采样有效前沿",
   "history": [
     {
       "date": "2026-07-08",
@@ -1214,6 +1214,14 @@
       "date": "2026-12-30",
       "day": 152,
       "topic": "最大分散度组合（MDP）",
+      "module": "资产配置",
+      "level": "advanced",
+      "style": "concept"
+    },
+    {
+      "date": "2026-12-31",
+      "day": 153,
+      "topic": "重采样有效前沿",
       "module": "资产配置",
       "level": "advanced",
       "style": "concept"
