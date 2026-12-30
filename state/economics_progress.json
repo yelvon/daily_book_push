@@ -1,15 +1,7 @@
 {
-  "current_day": 152,
-  "last_topic": "监管套利",
+  "current_day": 153,
+  "last_topic": "友岸外包",
   "history": [
-    {
-      "date": "2026-07-02",
-      "day": 8,
-      "topic": "消费者选择",
-      "module": "消费者选择",
-      "level": "beginner",
-      "style": "concept"
-    },
     {
       "date": "2026-07-03",
       "day": 9,
@@ -1150,6 +1142,14 @@
       "date": "2026-12-30",
       "day": 151,
       "topic": "监管套利",
+      "module": "全球化与制度",
+      "level": "advanced",
+      "style": "concept"
+    },
+    {
+      "date": "2026-12-31",
+      "day": 152,
+      "topic": "友岸外包",
       "module": "全球化与制度",
       "level": "advanced",
       "style": "concept"
