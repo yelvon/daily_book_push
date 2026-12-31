@@ -1,15 +1,7 @@
 {
-  "current_day": 153,
-  "last_topic": "友岸外包",
+  "current_day": 154,
+  "last_topic": "供应链尽职调查制度",
   "history": [
-    {
-      "date": "2026-07-03",
-      "day": 9,
-      "topic": "边际效用递减规律",
-      "module": "消费者选择",
-      "level": "beginner",
-      "style": "concept"
-    },
     {
       "date": "2026-07-04",
       "day": 10,
@@ -1150,6 +1142,14 @@
       "date": "2026-12-31",
       "day": 152,
       "topic": "友岸外包",
+      "module": "全球化与制度",
+      "level": "advanced",
+      "style": "concept"
+    },
+    {
+      "date": "2027-01-01",
+      "day": 153,
+      "topic": "供应链尽职调查制度",
       "module": "全球化与制度",
       "level": "advanced",
       "style": "concept"
