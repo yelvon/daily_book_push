@@ -1,6 +1,6 @@
 {
-  "current_day": 154,
-  "last_topic": "重采样有效前沿",
+  "current_day": 155,
+  "last_topic": "有效独立投注数（ENB）",
   "history": [
     {
       "date": "2026-07-08",
@@ -1222,6 +1222,14 @@
       "date": "2026-12-31",
       "day": 153,
       "topic": "重采样有效前沿",
+      "module": "资产配置",
+      "level": "advanced",
+      "style": "concept"
+    },
+    {
+      "date": "2027-01-01",
+      "day": 154,
+      "topic": "有效独立投注数（ENB）",
       "module": "资产配置",
       "level": "advanced",
       "style": "concept"
