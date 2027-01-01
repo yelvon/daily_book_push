@@ -1,6 +1,6 @@
 {
-  "current_day": 155,
-  "last_topic": "有效独立投注数（ENB）",
+  "current_day": 156,
+  "last_topic": "机构配置中的“分母效应”困境",
   "history": [
     {
       "date": "2026-07-08",
@@ -1233,6 +1233,14 @@
       "module": "资产配置",
       "level": "advanced",
       "style": "concept"
+    },
+    {
+      "date": "2027-01-02",
+      "day": 155,
+      "topic": "机构配置中的“分母效应”困境",
+      "module": "资产配置",
+      "level": "advanced",
+      "style": "case_review"
     }
   ]
 }
