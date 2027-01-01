@@ -1,15 +1,7 @@
 {
-  "current_day": 154,
-  "last_topic": "供应链尽职调查制度",
+  "current_day": 155,
+  "last_topic": "跨境转账受阻背后的“过度合规”",
   "history": [
-    {
-      "date": "2026-07-04",
-      "day": 10,
-      "topic": "超市的“买一送一”与“组合套餐”",
-      "module": "消费者选择",
-      "level": "beginner",
-      "style": "case_review"
-    },
     {
       "date": "2026-07-05",
       "day": 11,
@@ -1153,6 +1145,14 @@
       "module": "全球化与制度",
       "level": "advanced",
       "style": "concept"
+    },
+    {
+      "date": "2027-01-02",
+      "day": 154,
+      "topic": "跨境转账受阻背后的“过度合规”",
+      "module": "全球化与制度",
+      "level": "advanced",
+      "style": "case_review"
     }
   ]
 }
